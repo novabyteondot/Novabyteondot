@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaByte • Software Engineer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-zinc-950 text-white smooth-scroll">
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-zinc-950/80 backdrop-blur-lg">
+    <div class="max-w-screen-2xl mx-auto px-8 py-6 flex items-center justify-between">
+      <div class="flex items-center gap-x-3">
+        <div class="w-9 h-9 rounded-2xl overflow-hidden border border-[#00f5ff]/30">
+          <img src="https://pbs.twimg.com/profile_images/2085765502861754369/qw455kuE.jpg" alt="NovaByte" class="w-full h-full object-cover">
+        </div>
+        <h1 class="heading-font text-2xl tracking-tighter">NovaByte</h1>
+      </div>
+      
+      <div class="hidden md:flex items-center gap-x-10 text-sm font-medium">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-x-4">
+        <a href="https://x.com/novabyteondot" target="_blank" 
+           class="flex items-center gap-x-2 text-sm hover:text-[#00f5ff] transition-colors">
+          <i class="fa-brands fa-x-twitter"></i>
+          <span class="hidden sm:inline">@novabyteondot</span>
+        </a>
+        <button id="nav-contact-button"
+                class="px-6 py-3 bg-white text-black rounded-2xl font-medium text-sm hover:bg-[#00f5ff] hover:text-black transition-all">
+          Let's Build
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-screen-2xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
+      <div class="space-y-8">
+        <div class="inline-flex items-center gap-x-2 bg-white/5 text-white/70 text-sm px-5 py-2 rounded-3xl border border-white/10">
+          <span class="relative flex h-3 w-3">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+          </span>
+          Available for Web3 projects
+        </div>
+        
+        <h1 class="text-7xl md:text-8xl heading-font leading-none tracking-tighter">
+          Let the<br>code speak.
+        </h1>
+        
+        <p class="text-2xl text-white/70 max-w-md">
+          Software Engineer crafting immersive Web3 experiences, meme economies, and NFT ecosystems.
+        </p>
+        
+        <div class="flex items-center gap-x-6">
+          <button data-scroll-target="projects"
+                  class="px-8 py-5 bg-[#00f5ff] text-black rounded-3xl font-semibold flex items-center gap-x-3 hover:scale-105 transition-transform">
+            <span>Explore Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <a href="https://x.com/novabyteondot" target="_blank" 
+             class="flex items-center gap-x-3 text-white/70 hover:text-white transition-colors">
+            <i class="fa-brands fa-x-twitter text-2xl"></i>
+            <div>
+              <div class="text-sm">Follow on X</div>
+              <div class="text-xs">@novabyteondot</div>
+            </div>
+          </a>
+        </div>
+      </div>
+      
+      <div class="flex justify-center md:justify-end">
+        <div class="relative">
+          <div class="w-80 h-80 md:w-96 md:h-96 rounded-3xl border border-[#00f5ff]/20 p-4 bg-gradient-to-br from-zinc-900 to-black">
+            <img src="https://pbs.twimg.com/profile_images/2085765502861754369/qw455kuE.jpg" 
+                 alt="NovaByte Logo" 
+                 class="w-full h-full object-cover rounded-2xl">
+          </div>
+          <div class="absolute -bottom-4 -right-4 bg-zinc-900 border border-[#00f5ff]/30 text-[#00f5ff] text-sm px-6 py-3 rounded-3xl flex items-center gap-x-2 shadow-2xl">
+            <i class="fa-solid fa-cube"></i>
+            <span>Web3 • NFTs • Meme Coins</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="max-w-screen-2xl mx-auto px-8 py-28 border-t border-white/10">
+    <div class="grid md:grid-cols-12 gap-16 items-center">
+      <div class="md:col-span-5">
+        <span class="text-[#00f5ff] uppercase tracking-widest text-sm font-medium">Chapter 01 — Origin</span>
+        <h2 class="heading-font text-6xl tracking-tighter mt-3">NovaByte</h2>
+        <p class="text-2xl text-white/70 mt-6">
+          Software developer obsessed with building long-term ecosystems in Web3. 
+          I believe code should do the talking.
+        </p>
+        <div class="mt-12 text-white/60">
+          Permanent aphonia.<br>
+          Tired of seeking attention.<br>
+          Focused on creating things most people won't understand until they do.
+        </div>
+      </div>
+      <div class="md:col-span-7 text-lg text-white/80 leading-relaxed space-y-6">
+        <p>
+          With a background in full-stack development and deep expertise in blockchain infrastructure, 
+          I architect decentralized applications that blend beautiful interfaces with robust on-chain logic.
+        </p>
+        <p>
+          My current obsessions include meme coin launch infrastructure, dynamic NFT experiences, 
+          and experimental 2D × 3D gaming worlds. I build quietly but ship with conviction.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-black py-28">
+    <div class="max-w-screen-2xl mx-auto px-8">
+      <div class="flex justify-between items-baseline mb-12">
+        <h2 class="heading-font text-5xl tracking-tighter">Skills &amp; Toolkit</h2>
+        <p class="text-white/50">Technologies I ship with</p>
+      </div>
+      
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
+          <i class="fa-brands fa-ethereum text-4xl mb-6 text-[#00f5ff]"></i>
+          <div class="font-semibold">Solidity</div>
+          <div class="text-xs text-white/50 mt-1">Smart Contracts</div>
+        </div>
+        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
+          <i class="fa-brands fa-react text-4xl mb-6 text-[#00f5ff]"></i>
+          <div class="font-semibold">React / Next.js</div>
+          <div class="text-xs text-white/50 mt-1">Frontend</div>
+        </div>
+        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
+          <div class="text-4xl mb-6 font-mono font-bold text-[#00f5ff]">TS</div>
+          <div class="font-semibold">TypeScript</div>
+          <div class="text-xs text-white/50 mt-1">Type Safety</div>
+        </div>
+        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
+          <i class="fa-solid fa-cube text-4xl mb-6 text-[#00f5ff]"></i>
+          <div class="font-semibold">Web3.js • ethers.js</div>
+          <div class="text-xs text-white/50 mt-1">Blockchain Interaction</div>
+        </div>
+        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
+          <div class="text-4xl mb-6">NFT</div>
+          <div class="font-semibold">ERC-721 / ERC-1155</div>
+          <div class="text-xs text-white/50 mt-1">NFT Standards</div>
+        </div>
+        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
+          <i class="fa-solid fa-gamepad text-4xl mb-6 text-[#00f5ff]"></i>
+          <div class="font-semibold">Unity • Three.js</div>
+          <div class="text-xs text-white/50 mt-1">2D × 3D Experiences</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-screen-2xl mx-auto px-8 py-28">
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12">
+      <div>
+        <span class="uppercase text-sm tracking-widest text-[#00f5ff]">Featured Work</span>
+        <h2 class="heading-font text-6xl tracking-tighter">Selected Projects</h2>
+      </div>
+      
+      <!-- Filter Chips -->
+      <div class="flex flex-wrap gap-3" id="filters">
+        <button data-filter="all" class="active-chip px-6 py-3 text-sm rounded-3xl border border-[#00f5ff] text-[#00f5ff] hover:bg-[#00f5ff] hover:text-black transition-all">All</button>
+        <button data-filter="web3" class="px-6 py-3 text-sm rounded-3xl border border-white/20 hover:border-white/40 transition-all">Web3</button>
+        <button data-filter="nft" class="px-6 py-3 text-sm rounded-3xl border border-white/20 hover:border-white/40 transition-all">NFTs</button>
+        <button data-filter="meme" class="px-6 py-3 text-sm rounded-3xl border border-white/20 hover:border-white/40 transition-all">Meme Coins</button>
+        <button data-filter="gaming" class="px-6 py-3 text-sm rounded-3xl border border-white/20 hover:border-white/40 transition-all">Gaming</button>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="project-grid">
+      <!-- Populated via JS -->
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-black py-28">
+    <div class="max-w-screen-2xl mx-auto px-8">
+      <div class="max-w-2xl mx-auto">
+        <h2 class="heading-font text-6xl tracking-tighter text-center mb-6">Start a Conversation</h2>
+        <p class="text-center text-white/60 mb-12">Whether it's a Web3 idea, collaboration, or just to say what's up — I'm all ears (figuratively).</p>
+        
+        <form id="contact-form" class="space-y-8">
+          <div class="grid grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm mb-3 text-white/70">Name</label>
+              <input type="text" id="name" required
+                     class="w-full bg-white/5 border border-white/20 focus:border-[#00f5ff] rounded-3xl px-7 py-6 outline-none transition-colors">
+            </div>
+            <div>
+              <label class="block text-sm mb-3 text-white/70">Email</label>
+              <input type="email" id="email" required
+                     class="w-full bg-white/5 border border-white/20 focus:border-[#00f5ff] rounded-3xl px-7 py-6 outline-none transition-colors">
+            </div>
+          </div>
+          
+          <div>
+            <label class="block text-sm mb-3 text-white/70">Message</label>
+            <textarea id="message" rows="6" required
+                      class="w-full bg-white/5 border border-white/20 focus:border-[#00f5ff] rounded-3xl px-7 py-6 outline-none transition-colors resize-none"></textarea>
+          </div>
+          
+          <button type="submit"
+                  class="w-full py-7 bg-white text-black font-semibold text-lg rounded-3xl hover:bg-[#00f5ff] transition-all">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-950 border-t border-white/10 py-16">
+    <div class="max-w-screen-2xl mx-auto px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-y-8">
+        <div class="flex items-center gap-x-3">
+          <img src="https://pbs.twimg.com/profile_images/2085765502861754369/qw455kuE.jpg" alt="NovaByte" class="w-10 h-10 rounded-2xl">
+          <div>
+            <div class="heading-font">NovaByte</div>
+            <div class="text-xs text-white/40">© 2026 • Code. Innovate. Elevate.</div>
+          </div>
+        </div>
+        
+        <div class="flex items-center gap-x-6 text-lg">
+          <a href="https://x.com/novabyteondot" target="_blank" rel="noopener noreferrer" aria-label="NovaByte on X" title="X"
+             class="hover:text-[#00f5ff] transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://github.com/novabyteondot" target="_blank" rel="noopener noreferrer" aria-label="NovaByte on GitHub" title="GitHub"
+             class="hover:text-[#00f5ff] transition-colors"><i class="fa-brands fa-github"></i></a>
+          <a href="https://t.me/UnbanNova" target="_blank" rel="noopener noreferrer" aria-label="NovaByte on Telegram" title="Telegram"
+             class="hover:text-[#00f5ff] transition-colors"><i class="fa-brands fa-telegram"></i></a>
+          <a href="mailto:novabyteondot@gmail.com" aria-label="Email NovaByte" title="Email"
+             class="hover:text-[#00f5ff] transition-colors"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+        
+        <div class="text-white/40 text-sm">
+          Built with conviction • Let the code speak
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
