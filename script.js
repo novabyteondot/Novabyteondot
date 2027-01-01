@@ -1,79 +1,21 @@
 const projects = [
-  {
-    id: 1,
-    title: "Nebula Launchpad",
-    category: "meme",
-    description: "Fair-launch platform for meme coins with built-in liquidity locks and community vesting.",
-    tech: "Next.js • Solidity • The Graph",
-    image: "https://picsum.photos/id/1015/600/400"
-  },
-  {
-    id: 2,
-    title: "EchoNFT • Dynamic Realms",
-    category: "nft",
-    description: "Evolving NFTs that blend 2D illustrations with interactive 3D environments.",
-    tech: "Three.js • ERC-721 • IPFS",
-    image: "https://picsum.photos/id/201/600/400"
-  },
-  {
-    id: 3,
-    title: "ByteVault Wallet",
-    category: "web3",
-    description: "Multi-chain Web3 portfolio tracker with on-chain analytics and meme coin sniping tools.",
-    tech: "ethers.js • Tailwind • Supabase",
-    image: "https://picsum.photos/id/870/600/400"
-  },
-  {
-    id: 4,
-    title: "2D × 3D Fusion Engine",
-    category: "gaming",
-    description: "Experimental game prototype merging 2D pixel art with real-time 3D WebGL rendering.",
-    tech: "Unity • React Three Fiber",
-    image: "https://picsum.photos/id/1005/600/400"
-  },
-  {
-    id: 5,
-    title: "DAO Forge",
-    category: "web3",
-    description: "Governance toolkit for meme coin communities with proposal voting and treasury management.",
-    tech: "Solidity • Next.js • Wagmi",
-    image: "https://picsum.photos/id/133/600/400"
-  }
+  {title:"NovaPay",category:"web3",badge:"Independent portfolio demo",description:"React and TypeScript invoice and stablecoin checkout interface. Demo mode; no live payment claims.",tech:"React • TypeScript • Supabase",url:"https://novabyteondot.github.io/NovaPay/"},
+  {title:"FluxGrid",category:"gaming",badge:"Independent project",description:"3D hex puzzle adventure with routing mechanics, progressive levels and an Android build.",tech:"Three.js • TypeScript • Supabase",url:"https://novabyteondot.github.io/FluxGrid/"},
+  {title:"KAOS WARS",category:"web",badge:"Collaboration",description:"Game website and development collaboration for an independent Android game.",tech:"Web development • UI",url:"https://kaoswars.com/"},
+  {title:"Albubux Game",category:"ai",badge:"Contribution",description:"Contribution to the AI-assisted game creation feature.",tech:"AI game creation",url:"https://albubux-game.com/"},
+  {title:"AI Advertising Concepts",category:"ai",badge:"Creative portfolio",description:"Two vertical concept films showcasing luxury product cinematography and energetic product advertising.",tech:"AI-assisted creative • Motion",url:"creative.html"}
 ];
 
 function renderProjects(filteredProjects) {
-  const grid = document.getElementById('project-grid');
-  grid.innerHTML = '';
-
-  filteredProjects.forEach(project => {
-    grid.innerHTML += `
-      <div class="project-card group relative bg-zinc-900 rounded-3xl overflow-hidden border border-white/10 cursor-pointer" data-category="${project.category}">
-        <img src="${project.image}" alt="${project.title}" class="w-full aspect-video object-cover">
-
-        <div class="overlay absolute inset-0 bg-gradient-to-b from-transparent via-black/60 to-black/90 flex items-end p-8">
-          <div>
-            <div class="text-[#00f5ff] text-sm uppercase mb-2">${project.category}</div>
-            <h3 class="text-3xl heading-font mb-4">${project.title}</h3>
-            <p class="text-white/80 text-base leading-snug">${project.description}</p>
-            <div class="text-xs text-white/40 mt-6">${project.tech}</div>
-          </div>
-        </div>
-
-        <div class="p-8">
-          <div class="flex justify-between items-start">
-            <div>
-              <h3 class="text-3xl heading-font">${project.title}</h3>
-              <div class="text-[#00f5ff] text-sm mt-1 uppercase">${project.category}</div>
-            </div>
-            <i class="fa-solid fa-arrow-up-right text-[#00f5ff] mt-2"></i>
-          </div>
-        </div>
-      </div>`;
-  });
-
-  if (filteredProjects.length === 0) {
-    grid.innerHTML = '<p class="col-span-full text-center py-12 text-white/50">No projects found in this category.</p>';
-  }
+ const grid=document.getElementById('project-grid');
+ grid.innerHTML=filteredProjects.map((p,i)=>`
+  <a href="${p.url}" class="block project-card group relative bg-zinc-900 rounded-3xl border border-white/10 hover:border-[#00f5ff]/60 transition-all overflow-hidden">
+    <div class="p-8 min-h-[260px] flex flex-col justify-between">
+      <div><div class="text-[#00f5ff] text-sm uppercase tracking-wider mb-4">${p.category} · ${p.badge}</div>
+        <h3 class="text-3xl heading-font mb-4">${p.title}</h3><p class="text-white/70 leading-relaxed">${p.description}</p></div>
+      <div class="flex items-end justify-between gap-4 mt-8"><span class="text-sm text-white/50">${p.tech}</span><span class="text-[#00f5ff] font-semibold">Open ↗</span></div>
+    </div>
+  </a>`).join('') || '<p class="col-span-full text-center py-12 text-white/50">No projects found in this category.</p>';
 }
 
 function filterProjects(category) {
