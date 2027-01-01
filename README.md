@@ -4,10 +4,10 @@
 
 I'm a developer building things, learning in public, and turning ideas into projects. Based remotely, working from home.
 
-- 🔭 Building and improving my GitHub projects
-- 🌱 Always learning and experimenting
-- 💬 Open to conversations about software, ideas, and collaboration
-- 🌐 Find me online as **@Novabyteondot**
+-  Building and improving my GitHub projects
+-  Always learning and experimenting
+-  Open to conversations about software, ideas, and collaboration
+-  Find me online as **@Novabyteondot**
 
 ## Connect
 
