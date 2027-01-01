@@ -32,10 +32,10 @@ I work across **12+ programming languages and technologies**, including:
 
 ## Currently
 
-- 🔭 Building and improving my GitHub projects
-- 🌱 Expanding across blockchain, automation, game development, and full-stack systems
-- 💬 Open to conversations about software, ideas, and collaboration
-- 🌐 Find me online as **@Novabyteondot**
+-  Building and improving my GitHub projects
+-  Expanding across blockchain, automation, game development, and full-stack systems
+-  Open to conversations about software, ideas, and collaboration
+-  Find me online as **@Novabyteondot**
 
 ## Connect
 
