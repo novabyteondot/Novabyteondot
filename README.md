@@ -13,7 +13,7 @@ I'm a developer building things, learning in public, and turning ideas into proj
 
 - [GitHub](https://github.com/novabyteondot)
 - [X / Twitter](https://x.com/Novabyteondot)
-
+- [Telegram](t.me/GhostNova1)
 ## GitHub Stats
 
 <p align="center">
