@@ -1,266 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NovaByte • Software & Creative Developer</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0e10">
+<meta name="description" content="NovaByte — independent software developer and creative technologist. Selected web, Web3, games and AI-assisted advertising projects.">
+<title>NovaByte — Software & Creative Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0e10;--panel:#131619;--ink:#f2f3ef;--muted:#a1a5a6;--line:#292e30;--green:#d2fa67;--pale:#e9ebdf;--dark:#141911;--heading:'Space Grotesk',sans-serif;--body:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 var(--body);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}button,a{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--green);outline-offset:5px}button{cursor:pointer}img,svg,video{display:block;max-width:100%}.wrap{width:min(1240px,calc(100% - 88px));margin:auto}.mono{font:600 11px/1.4 ui-monospace,SFMono-Regular,monospace;letter-spacing:.11em;text-transform:uppercase}.dim{color:var(--muted)}.accent{color:var(--green)}.dot{display:inline-block;background:var(--green);width:7px;height:7px;border-radius:50%;box-shadow:0 0 15px #d2fa6780;margin-right:8px}.nav{position:sticky;top:0;z-index:10;background:#0c0e10e8;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav .wrap{height:75px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:10px;font:700 24px var(--heading);letter-spacing:-.06em}.brand-icon{width:32px;height:32px;border-radius:8px;background:var(--green);color:#141911;display:grid;place-items:center;font-weight:700;letter-spacing:-.12em;font-size:18px}.navlinks{display:flex;gap:26px;align-items:center;font-weight:600;color:#bec0bd;font-size:13px}.navlinks a:hover{color:var(--green)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:52px;padding:14px 21px;border-radius:7px;font-weight:800;font-size:13px;line-height:1.3;transition:transform .2s,background .2s,color .2s;border:1px solid transparent}.btn:hover{transform:translateY(-2px)}.primary{background:var(--green);color:#171d0d}.primary:hover{background:white}.outline{border-color:#495150;color:var(--ink);background:transparent}.outline:hover{border-color:var(--green);color:var(--green)}.navcta{min-height:42px}.menu{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 14px}.hero{position:relative;overflow:hidden;isolation:isolate;padding:64px 0 36px;background:radial-gradient(ellipse at 77% 38%,#2a381b43,transparent 47%)}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:60px 60px;mask-image:linear-gradient(to right,transparent,#000 60%)}.eyebrow{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px;gap:12px}.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;align-items:center;gap:20px;padding:64px 0 54px}.hero h1{font:600 clamp(60px,8.45vw,127px)/.89 var(--heading);letter-spacing:-.085em;margin:16px 0 27px;max-width:800px}.hero h1 .green{color:var(--green)}.hero p{font-size:17px;max-width:510px;color:#b6bcb8;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.art{position:relative;aspect-ratio:1/1;min-width:0;display:grid;place-items:center}.art svg{width:100%;height:100%;overflow:visible}.art .rotation{transform-origin:250px 250px;animation:rotate 45s linear infinite}.art .glyph{animation:float 5s ease-in-out infinite;transform-origin:250px 250px}.art .signal{animation:pulse 3s ease infinite}.art .label{position:absolute;font:11px ui-monospace,monospace;color:#bbc0a9;letter-spacing:.1em}.art .a{top:13%;left:2%}.art .b{bottom:12%;right:0}.art .c{bottom:0;left:3%}@keyframes rotate{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-10px)}}@keyframes pulse{50%{opacity:.38}}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}.stat{padding:23px 25px;background:#111518;display:flex;gap:14px;align-items:center}.stat strong{font:600 35px var(--heading);letter-spacing:-.07em;white-space:nowrap}.stat span{color:#a9afab;line-height:1.35;font-size:12px}.skills-strip{border-bottom:1px solid var(--line);padding:22px 0}.skills-strip .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.skills-strip .tech{display:flex;gap:22px;flex-wrap:wrap;color:#a4a9a3;align-items:center;font:600 13px var(--heading)}.skills-strip .tech span:before{content:"+";color:var(--green);font-family:monospace;margin-right:7px}.section{padding:100px 0}.section-header{display:flex;justify-content:space-between;align-items:flex-end;gap:25px;margin-bottom:35px}.section-kicker{display:flex;gap:8px;align-items:center;margin-bottom:13px}.section h2,.light h2{font:600 clamp(42px,6vw,76px)/.98 var(--heading);letter-spacing:-.075em;margin:0}.section-header p{max-width:380px;color:#aeb3ae;margin:0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 25px}.filter{color:#bec4bf;background:transparent;border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-size:12px;font-weight:700}.filter[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#161b0e}.filter:hover{border-color:var(--green)}.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.work{border:1px solid #2b3131;border-radius:12px;background:var(--panel);overflow:hidden;transition:transform .3s,border-color .3s;display:flex;flex-direction:column}.work:hover{transform:translateY(-5px);border-color:#d2fa6788}.visual{aspect-ratio:16/9;position:relative;overflow:hidden;background:#1b2024;display:grid;place-items:center}.visual .badge{position:absolute;left:14px;top:14px;padding:7px 10px;border:1px solid #ffffff24;border-radius:5px;background:#0c0e10a0;backdrop-filter:blur(10px);font-size:10px;font-weight:700;z-index:2}.visual svg{width:100%;height:100%}.work-info{padding:24px;display:flex;flex:1;flex-direction:column}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.work h3{font:600 28px/1 var(--heading);letter-spacing:-.05em;margin:10px 0}.work-info p{font-size:14px;line-height:1.6;color:var(--muted);margin:0 0 22px;max-width:440px}.work-info .meta{margin-top:auto;padding-top:15px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}.work-info .meta span{font-family:monospace;font-size:11px;letter-spacing:.01em;color:#b3bdb2}.go{width:42px;height:42px;border:1px solid #48514c;border-radius:50%;display:grid;place-items:center;font-size:20px;flex:none;transition:.25s}.work:hover .go{background:var(--green);color:var(--dark);border-color:var(--green)}.work[hidden]{display:none}
+.payvisual{background:radial-gradient(ellipse at 50% 100%,#28624b,#122c26 58%,#0d1d1e)}.fluxvisual{background:radial-gradient(ellipse at 50% 50%,#202640,#111321 65%)}.kaosvisual{background:radial-gradient(ellipse at 50% 45%,#662e50,#201326 60%,#181019)}.albvisual{background:radial-gradient(ellipse at 70% 35%,#3d446d,#172347 60%,#101529)}
+.creative{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:44px;padding:38px;border:1px solid #343c32;background:#171c17;border-radius:14px;margin-top:20px;overflow:hidden}.creative-copy h3{font:600 clamp(35px,4.5vw,53px)/1 var(--heading);letter-spacing:-.06em;margin:15px 0}.creative-copy p{color:var(--muted);max-width:360px}.films{display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}.film{background:#101210;border:1px solid #343d32;border-radius:9px;overflow:hidden}.film video{width:100%;aspect-ratio:9/14;object-fit:cover;background:#080b09}.film span{display:block;padding:10px 12px;font-size:11px;color:#c0c6bc}.film video:focus-visible{outline:2px solid var(--green)}
+.light{color:#171c13;background:var(--pale);padding:88px 0}.light .mono{color:#5a6752}.light .section-header p{color:#51554d}.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid #c1c8b6;gap:1px;background:#c1c8b6;overflow:hidden;border-radius:12px}.service{background:#eff0e8;padding:28px;min-height:245px}.service .num{font-family:monospace;font-size:12px;color:#68735d}.service h3{font:600 26px/1.05 var(--heading);letter-spacing:-.04em;margin:26px 0 14px}.service p{font-size:13px;color:#525a4c;line-height:1.6}.service .mini{width:45px;height:45px;border:1px solid #b4c0a9;border-radius:10px;display:grid;place-items:center;margin-top:20px;color:#333b2a;font:600 24px var(--heading)}
+.process{display:grid;grid-template-columns:1fr 1.1fr;gap:36px}.process-intro h2{max-width:550px}.process-intro p{color:#afb5af;max-width:420px}.steps{display:grid;gap:0}.step{display:grid;grid-template-columns:50px minmax(0,1fr);gap:17px;border-bottom:1px solid var(--line);padding:18px 0}.step:first-child{border-top:1px solid var(--line)}.step .num{font:600 13px ui-monospace,monospace;color:var(--green);padding-top:5px}.step h3{font:600 21px var(--heading);margin:0 0 6px;letter-spacing:-.04em}.step p{margin:0;color:var(--muted);font-size:13px}.about-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0}.about-band .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}.about-band h3{font:600 28px var(--heading);letter-spacing:-.05em;margin:7px 0}.about-band p{color:var(--muted);margin:0}.about-details{display:grid;gap:10px;justify-content:end}.about-details .tag{display:inline-flex;align-items:center;gap:8px;color:#b7c0b9;font-size:12px}.contact{padding:76px 0;background:radial-gradient(ellipse at 20% 100%,#2d4019,transparent 60%)}.contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px}.contact h2{font:600 clamp(50px,7vw,98px)/.88 var(--heading);letter-spacing:-.085em;margin:18px 0}.contact p{color:#b5bdb2;max-width:430px}.email{display:inline-block;font-weight:800;color:var(--green);overflow-wrap:anywhere;margin-top:16px}.contact form{border:1px solid var(--line);border-radius:14px;padding:24px;background:#121712b9}.field{display:grid;gap:6px;margin-bottom:15px}.field label{font-size:12px;color:#c3cbc0;font-weight:700}.field input,.field textarea{background:#0d120d;border:1px solid #364130;color:var(--ink);border-radius:6px;padding:12px;font:inherit;width:100%}.field textarea{min-height:110px;resize:vertical}.contact .btn{width:100%}.contact small{display:block;color:var(--muted);margin-top:11px;font-size:11px}.footer{padding:28px 0;border-top:1px solid var(--line)}.footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.footer .links{display:flex;gap:19px;flex-wrap:wrap;color:var(--muted);font-size:12px}.footer a:hover{color:var(--green)}.footer .copy{color:#69706a;font-size:11px}
+@media(max-width:960px){.wrap{width:min(100% - 48px,1240px)}.navlinks{gap:15px}.hero-grid{padding:48px 0;grid-template-columns:1.2fr .8fr}.hero h1{font-size:clamp(54px,8.7vw,94px)}.stat{padding:18px 12px}.stat strong{font-size:29px}.stat span{font-size:11px}.section{padding:76px 0}.creative{gap:22px;padding:25px}.contact-grid{gap:25px}.service{padding:20px}}
+@media(max-width:680px){.wrap{width:calc(100% - 36px)}.nav .wrap{height:65px}.brand{font-size:21px}.navcta{display:none}.menu{display:inline-block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#121619;border-bottom:1px solid var(--line);padding:20px;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:11px}.hero{padding:24px 0}.eyebrow{font-size:10px}.eyebrow .rightnote{display:none}.hero-grid{grid-template-columns:1fr;padding:35px 0 20px;gap:0}.hero h1{font-size:clamp(58px,13.5vw,91px);margin:18px 0 22px}.hero p{font-size:15px}.art{max-width:330px;width:100%;margin:0 auto;aspect-ratio:1/0.92}.stats{grid-template-columns:1fr}.stat{padding:13px 16px}.stat strong{min-width:92px}.skills-strip .wrap{gap:10px}.skills-strip .tech{gap:10px 16px;font-size:12px}.section{padding:56px 0}.section-header{display:block;margin-bottom:22px}.section-header p{margin-top:14px}.works,.services,.process,.contact-grid,.about-band .wrap{grid-template-columns:1fr}.work-info{padding:20px}.creative{grid-template-columns:1fr;padding:20px;gap:18px}.creative-copy h3{font-size:37px}.light{padding:60px 0}.service{min-height:0;padding:24px}.service h3{margin:20px 0 10px}.about-details{justify-content:start}.about-band{padding:22px 0}.contact{padding:56px 0}.contact form{padding:18px}.contact-grid{gap:28px}.footer{padding:23px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
-<body class="bg-zinc-950 text-white smooth-scroll">
-  <!-- Navbar -->
-  <nav class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-zinc-950/80 backdrop-blur-lg">
-    <div class="max-w-screen-2xl mx-auto px-8 py-6 flex items-center justify-between">
-      <div class="flex items-center gap-x-3">
-        <div class="w-9 h-9 rounded-2xl overflow-hidden border border-[#00f5ff]/30">
-          <img src="https://pbs.twimg.com/profile_images/2085765502861754369/qw455kuE.jpg" alt="NovaByte" class="w-full h-full object-cover">
-        </div>
-        <h1 class="heading-font text-2xl tracking-tighter">NovaByte</h1>
-      </div>
-      
-      <div class="hidden md:flex items-center gap-x-10 text-sm font-medium">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="creative.html" class="nav-link">Creative Work</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </div>
-
-      <div class="flex items-center gap-x-4">
-        <a href="https://x.com/novabyteondot" target="_blank" 
-           class="flex items-center gap-x-2 text-sm hover:text-[#00f5ff] transition-colors">
-          <i class="fa-brands fa-x-twitter"></i>
-          <span class="hidden sm:inline">@novabyteondot</span>
-        </a>
-        <button id="nav-contact-button"
-                class="px-6 py-3 bg-white text-black rounded-2xl font-medium text-sm hover:bg-[#00f5ff] hover:text-black transition-all">
-          Let's Build
-        </button>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero -->
-  <header class="hero-bg min-h-screen flex items-center pt-20">
-    <div class="max-w-screen-2xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
-      <div class="space-y-8">
-        <div class="inline-flex items-center gap-x-2 bg-white/5 text-white/70 text-sm px-5 py-2 rounded-3xl border border-white/10">
-          <span class="relative flex h-3 w-3">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
-          </span>
-          Available for remote software & creative projects
-        </div>
-        
-        <h1 class="text-7xl md:text-8xl heading-font leading-none tracking-tighter">
-          Let the<br>code speak.
-        </h1>
-        
-        <p class="text-2xl text-white/70 max-w-md">
-          Full-stack developer building responsive websites, Web3 apps, interactive games and AI-assisted creative experiences.
-        </p>
-        
-        <div class="flex items-center gap-x-6">
-          <button data-scroll-target="projects"
-                  class="px-8 py-5 bg-[#00f5ff] text-black rounded-3xl font-semibold flex items-center gap-x-3 hover:scale-105 transition-transform">
-            <span>Explore Projects</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </button>
-          <a href="https://x.com/novabyteondot" target="_blank" 
-             class="flex items-center gap-x-3 text-white/70 hover:text-white transition-colors">
-            <i class="fa-brands fa-x-twitter text-2xl"></i>
-            <div>
-              <div class="text-sm">Follow on X</div>
-              <div class="text-xs">@novabyteondot</div>
-            </div>
-          </a>
-        </div>
-      </div>
-      
-      <div class="flex justify-center md:justify-end">
-        <div class="relative">
-          <div class="w-80 h-80 md:w-96 md:h-96 rounded-3xl border border-[#00f5ff]/20 p-4 bg-gradient-to-br from-zinc-900 to-black">
-            <img src="https://pbs.twimg.com/profile_images/2085765502861754369/qw455kuE.jpg" 
-                 alt="NovaByte Logo" 
-                 class="w-full h-full object-cover rounded-2xl">
-          </div>
-          <div class="absolute -bottom-4 -right-4 bg-zinc-900 border border-[#00f5ff]/30 text-[#00f5ff] text-sm px-6 py-3 rounded-3xl flex items-center gap-x-2 shadow-2xl">
-            <i class="fa-solid fa-cube"></i>
-            <span>Web • AI • Games • Web3</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- About -->
-  <section id="about" class="max-w-screen-2xl mx-auto px-8 py-28 border-t border-white/10">
-    <div class="grid md:grid-cols-12 gap-16 items-center">
-      <div class="md:col-span-5">
-        <span class="text-[#00f5ff] uppercase tracking-widest text-sm font-medium">Chapter 01 — Origin</span>
-        <h2 class="heading-font text-6xl tracking-tighter mt-3">NovaByte</h2>
-        <p class="text-2xl text-white/70 mt-6">
-          Software developer with five years of hands-on coding and project experience. I believe code should do the talking.
-        </p>
-        <div class="mt-12 text-white/60">
-          Open to remote development and creative contracts.<br>
-          Clear written communication and practical, project-based collaboration.
-        </div>
-      </div>
-      <div class="md:col-span-7 text-lg text-white/80 leading-relaxed space-y-6">
-        <p>
-          I build responsive interfaces with React and TypeScript, connect them to APIs and databases, and ship interactive projects with Web3 and game-development tools.
-        </p>
-        <p>
-          My interests include payment interfaces, browser and mobile games, AI-assisted development and motion advertising. Explore my live projects and creative samples below.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="bg-black py-28">
-    <div class="max-w-screen-2xl mx-auto px-8">
-      <div class="flex justify-between items-baseline mb-12">
-        <h2 class="heading-font text-5xl tracking-tighter">Skills &amp; Toolkit</h2>
-        <p class="text-white/50">Technologies I ship with</p>
-      </div>
-      
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
-          <i class="fa-brands fa-ethereum text-4xl mb-6 text-[#00f5ff]"></i>
-          <div class="font-semibold">Solidity</div>
-          <div class="text-xs text-white/50 mt-1">Smart Contracts</div>
-        </div>
-        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
-          <i class="fa-brands fa-react text-4xl mb-6 text-[#00f5ff]"></i>
-          <div class="font-semibold">React / Next.js</div>
-          <div class="text-xs text-white/50 mt-1">Frontend</div>
-        </div>
-        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
-          <div class="text-4xl mb-6 font-mono font-bold text-[#00f5ff]">TS</div>
-          <div class="font-semibold">TypeScript</div>
-          <div class="text-xs text-white/50 mt-1">Type Safety</div>
-        </div>
-        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
-          <i class="fa-solid fa-cube text-4xl mb-6 text-[#00f5ff]"></i>
-          <div class="font-semibold">Web3.js • ethers.js</div>
-          <div class="text-xs text-white/50 mt-1">Blockchain Interaction</div>
-        </div>
-        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
-          <div class="text-4xl mb-6">NFT</div>
-          <div class="font-semibold">ERC-721 / ERC-1155</div>
-          <div class="text-xs text-white/50 mt-1">NFT Standards</div>
-        </div>
-        <div class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-3xl px-8 py-10 transition-colors flex flex-col items-center text-center">
-          <i class="fa-solid fa-gamepad text-4xl mb-6 text-[#00f5ff]"></i>
-          <div class="font-semibold">Unity • Three.js</div>
-          <div class="text-xs text-white/50 mt-1">2D × 3D Experiences</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="max-w-screen-2xl mx-auto px-8 py-28">
-    <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12">
-      <div>
-        <span class="uppercase text-sm tracking-widest text-[#00f5ff]">Featured Work</span>
-        <h2 class="heading-font text-6xl tracking-tighter">Selected Projects</h2>
-      </div>
-      
-      <!-- Filter Chips -->
-      <div class="flex flex-wrap gap-3" id="filters">
-        <button data-filter="all" class="active-chip px-6 py-3 text-sm rounded-3xl border border-[#00f5ff] text-[#00f5ff] hover:bg-[#00f5ff] hover:text-black transition-all">All</button>
-        <button data-filter="web3" class="px-6 py-3 text-sm rounded-3xl border border-white/20 hover:border-white/40 transition-all">Web3</button>
-        <button data-filter="nft" class="px-6 py-3 text-sm rounded-3xl border border-white/20 hover:border-white/40 transition-all">NFTs</button>
-        <button data-filter="meme" class="px-6 py-3 text-sm rounded-3xl border border-white/20 hover:border-white/40 transition-all">Meme Coins</button>
-        <button data-filter="gaming" class="px-6 py-3 text-sm rounded-3xl border border-white/20 hover:border-white/40 transition-all">Gaming</button>
-      </div>
-    </div>
-
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="project-grid">
-      <!-- Populated via JS -->
-    </div>
-  </section>
-
-  <!-- Creative work -->
-  <section class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10">
-    <div class="p-8 md:p-14 rounded-3xl border border-[#00f5ff]/20 bg-zinc-900">
-      <span class="text-[#00f5ff] text-sm uppercase tracking-widest">Creative work</span>
-      <h2 class="heading-font text-4xl md:text-6xl tracking-tighter mt-4">Motion &amp; AI creative</h2>
-      <p class="mt-5 text-white/70 max-w-2xl">Two independently produced AI advertising concepts, from cinematic luxury product shots to playful snack advertising. View the films alongside selected website work.</p>
-      <div class="flex flex-wrap gap-3 mt-8"><a href="creative.html" class="px-6 py-4 rounded-2xl bg-[#00f5ff] text-black font-semibold">View creative showcase ↗</a><a href="cv.html" class="px-6 py-4 rounded-2xl border border-white/20">View CV</a><a href="https://github.com/novabyteondot" class="px-6 py-4 rounded-2xl border border-white/20">GitHub</a></div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="bg-black py-28">
-    <div class="max-w-screen-2xl mx-auto px-8">
-      <div class="max-w-2xl mx-auto">
-        <h2 class="heading-font text-6xl tracking-tighter text-center mb-6">Start a Conversation</h2>
-        <p class="text-center text-white/60 mb-12">Available for remote development, creative projects and technical collaborations. Let’s discuss what you need.</p>
-        
-        <form id="contact-form" class="space-y-8">
-          <div class="grid grid-cols-2 gap-6">
-            <div>
-              <label class="block text-sm mb-3 text-white/70">Name</label>
-              <input type="text" id="name" required
-                     class="w-full bg-white/5 border border-white/20 focus:border-[#00f5ff] rounded-3xl px-7 py-6 outline-none transition-colors">
-            </div>
-            <div>
-              <label class="block text-sm mb-3 text-white/70">Email</label>
-              <input type="email" id="email" required
-                     class="w-full bg-white/5 border border-white/20 focus:border-[#00f5ff] rounded-3xl px-7 py-6 outline-none transition-colors">
-            </div>
-          </div>
-          
-          <div>
-            <label class="block text-sm mb-3 text-white/70">Message</label>
-            <textarea id="message" rows="6" required
-                      class="w-full bg-white/5 border border-white/20 focus:border-[#00f5ff] rounded-3xl px-7 py-6 outline-none transition-colors resize-none"></textarea>
-          </div>
-          
-          <button type="submit"
-                  class="w-full py-7 bg-white text-black font-semibold text-lg rounded-3xl hover:bg-[#00f5ff] transition-all">
-            Send Message
-          </button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-zinc-950 border-t border-white/10 py-16">
-    <div class="max-w-screen-2xl mx-auto px-8">
-      <div class="flex flex-col md:flex-row justify-between items-center gap-y-8">
-        <div class="flex items-center gap-x-3">
-          <img src="https://pbs.twimg.com/profile_images/2085765502861754369/qw455kuE.jpg" alt="NovaByte" class="w-10 h-10 rounded-2xl">
-          <div>
-            <div class="heading-font">NovaByte</div>
-            <div class="text-xs text-white/40">© 2027 • Code. Innovate. Elevate.</div>
-          </div>
-        </div>
-        
-        <div class="flex items-center gap-x-6 text-lg">
-          <a href="https://x.com/novabyteondot" target="_blank" rel="noopener noreferrer" aria-label="NovaByte on X" title="X"
-             class="hover:text-[#00f5ff] transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://github.com/novabyteondot" target="_blank" rel="noopener noreferrer" aria-label="NovaByte on GitHub" title="GitHub"
-             class="hover:text-[#00f5ff] transition-colors"><i class="fa-brands fa-github"></i></a>
-          <a href="https://t.me/GhostNova1" target="_blank" rel="noopener noreferrer" aria-label="NovaByte on Telegram" title="Telegram"
-             class="hover:text-[#00f5ff] transition-colors"><i class="fa-brands fa-telegram"></i></a>
-          <a href="mailto:novabyteondot@gmail.com" aria-label="Email NovaByte" title="Email"
-             class="hover:text-[#00f5ff] transition-colors"><i class="fa-solid fa-envelope"></i></a>
-        </div>
-        
-        <div class="text-white/40 text-sm">
-          Built with conviction • Let the code speak
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js" defer></script>
-</body>
-</html>
+<body>
+<nav class="nav"><div class="wrap">
+<a class="brand" href="#top" aria-label="NovaByte home"><span class="brand-icon" aria-hidden="true">N<span style="font-size:.7em">B</span></span>NovaByte<span class="accent" style="font-size:14px;align-self:flex-start">✳</span></a>
+<button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">Menu ☰</button>
+<div class="navlinks" id="navlinks"><a href="#work">Work</a><a href="#services">Capabilities</a><a href="#about">About</a><a href="creative.html">Creative</a><a href="cv.html">CV ↗</a></div>
+<a class="btn primary navcta" href="#contact">Let's work <span>↗</span></a>
+</div></nav>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div class="eyebrow mono"><span><i class="dot"></i>Available for remote work</span><span class="rightnote dim">Independent developer / EST. projects since 2021</span></div>
+<div class="hero-grid">
+<div><span class="mono accent">01 — Design. Code. Deliver.</span><h1>Build what<br>comes <span class="green">next.</span></h1><p>I'm NovaByte, a full-stack developer and creative technologist building digital products at the intersection of software, games, Web3 and AI-assisted design.</p><div class="actions"><a class="btn primary" href="#work">Explore selected work <span>↓</span></a><a class="btn outline" href="https://github.com/novabyteondot">GitHub ↗</a></div></div>
+<div class="art" aria-label="Animated NovaByte orbit brand artwork" role="img">
+<svg viewBox="0 0 500 500" aria-hidden="true"><defs><radialGradient id="orb"><stop stop-color="#91bd4055"/><stop offset="1" stop-color="#0c0e1000"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1ffb1"/><stop offset=".46" stop-color="#d2fa67"/><stop offset="1" stop-color="#79aa27"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<circle cx="250" cy="250" r="240" fill="url(#orb)"/><g stroke="#77865c" stroke-opacity=".38" fill="none"><circle cx="250" cy="250" r="212"/><circle cx="250" cy="250" r="190" stroke-dasharray="1 8"/><circle cx="250" cy="250" r="166"/><circle cx="250" cy="250" r="130" stroke-dasharray="2 9"/><path d="M0 250H500M250 0V500M95 95L405 405M405 95L95 405" stroke-opacity=".16"/></g>
+<g class="rotation"><ellipse cx="250" cy="250" rx="220" ry="92" stroke="#d2fa67" stroke-opacity=".46" fill="none" transform="rotate(-36 250 250)"/><ellipse cx="250" cy="250" rx="218" ry="95" stroke="#d2fa67" stroke-opacity=".20" fill="none" transform="rotate(39 250 250)"/><circle cx="430" cy="122" r="5" fill="#d2fa67" filter="url(#glow)"/><circle cx="114" cy="426" r="4" fill="#d2fa67"/></g>
+<g class="glyph"><path d="M125 193L125 325 152 310 152 235 226 301 252 287 252 158 225 173 225 248 152 179Z" fill="none" stroke="#d2fa67" stroke-width="3" stroke-linejoin="round" opacity=".18" transform="translate(11 13)"/><path d="M125 193L125 325 152 310 152 235 226 301 252 287 252 158 225 173 225 248 152 179Z" fill="url(#metal)" stroke="#e9ff8e" stroke-width="1.4" stroke-linejoin="round"/><path d="M271 157L335 123Q369 110 369 143L369 181 349 204Q385 195 385 231L385 268Q385 290 359 303L271 351Z M300 181L300 225 338 203Q344 200 344 192L344 160Z M300 255L300 303 347 278Q359 272 359 262L359 238Z" fill="url(#metal)" fill-rule="evenodd" stroke="#e9ff8e" stroke-width="1.3"/><path d="M271 351L385 291" stroke="#d2fa67" stroke-opacity=".35" stroke-width="10"/></g>
+<circle class="signal" cx="83" cy="250" r="3.5" fill="#d2fa67"/><circle class="signal" cx="250" cy="38" r="3.5" fill="#d2fa67"/><circle class="signal" cx="250" cy="460" r="3.5" fill="#d2fa67"/></svg>
+<span class="label a">NB / LAB 01</span><span class="label b">CREATIVE SYSTEMS ↗</span><span class="label c">DESIGNED TO SHIP.</span>
+</div></div>
+<div class="stats"><div class="stat"><strong>5 yrs</strong><span>Hands-on coding<br>&amp; project experience</span></div><div class="stat"><strong>04</strong><span>Technical projects<br>featured below</span></div><div class="stat"><strong>02</strong><span>AI motion concepts<br>available to view</span></div></div>
+</div></section>
+<div class="skills-strip"><div class="wrap"><span class="mono accent">Toolkit</span><div class="tech"><span>React</span><span>TypeScript</span><span>Python</span><span>Node.js</span><span>Supabase</span><span>Three.js</span><span>Solana</span><span>Tailwind</span></div></div></div>
+<section id="work" class="section"><div class="wrap">
+<div class="section-header"><div><div class="section-kicker mono accent">02 / Portfolio</div><h2>Selected work<span class="accent">.</span></h2></div><p>Working demos, development contributions and creative experiments. Each project links to the actual work.</p></div>
+<div class="filters" aria-label="Filter featured projects"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="web" aria-pressed="false">Web</button><button class="filter" data-filter="web3" aria-pressed="false">Web3</button><button class="filter" data-filter="gaming" aria-pressed="false">Gaming</button><button class="filter" data-filter="ai" aria-pressed="false">AI</button></div>
+<div class="works" id="project-grid">
+<a class="work" data-category="web web3" href="https://novabyteondot.github.io/NovaPay/"><div class="visual payvisual"><span class="badge">PORTFOLIO DEMO</span><svg viewBox="0 0 600 338" aria-hidden="true"><g transform="translate(74 54)"><rect width="452" height="228" rx="13" fill="#101c1c" stroke="#789f88" stroke-opacity=".5"/><rect width="452" height="28" rx="10" fill="#1f322d"/><circle cx="16" cy="14" r="3" fill="#e2a878"/><circle cx="26" cy="14" r="3" fill="#dada7d"/><circle cx="36" cy="14" r="3" fill="#b9e690"/><g font-family="sans-serif"><text x="20" y="59" fill="#d2fa67" font-size="12" font-weight="bold">NovaPay</text><rect x="20" y="78" width="84" height="130" rx="6" fill="#192c29"/><rect x="32" y="95" width="58" height="7" rx="3" fill="#577464"/><rect x="32" y="113" width="46" height="5" rx="3" fill="#405e50"/><rect x="32" y="130" width="53" height="5" rx="3" fill="#405e50"/><rect x="118" y="48" width="314" height="160" rx="9" fill="#1a2c28"/><text x="135" y="72" fill="#a4b8ab" font-size="10">Invoice preview</text><text x="135" y="111" fill="#f3f8f0" font-size="29" font-weight="bold">USDC</text><rect x="135" y="126" width="170" height="6" rx="3" fill="#526e5d"/><rect x="135" y="140" width="108" height="6" rx="3" fill="#526e5d"/><rect x="135" y="165" width="135" height="26" rx="6" fill="#d2fa67"/><text x="155" y="183" font-size="10" font-weight="bold" fill="#122515">Create invoice ↗</text><rect x="327" y="89" width="81" height="81" rx="7" fill="#233d34" stroke="#637c6d"/><path d="M342 104H360V122H342ZM376 104H394V122H376ZM342 137H360V155H342ZM370 131H377V140H370ZM384 142H395V155H384ZM368 148H375V155H368Z" fill="#c6e6bc"/></g></g></svg></div><div class="work-info"><div class="mono accent">01 / Fintech &amp; Web3</div><h3>NovaPay</h3><p>Non-custodial stablecoin invoicing and checkout interface. A React and TypeScript portfolio demo.</p><div class="meta"><span>REACT · TS · SUPABASE</span><span class="go" aria-hidden="true">↗</span></div></div></a>
+<a class="work" data-category="web gaming web3" href="https://novabyteondot.github.io/FluxGrid/"><div class="visual fluxvisual"><span class="badge">INDEPENDENT PROJECT</span><svg viewBox="0 0 600 338" aria-hidden="true"><defs><g id="hex"><path d="M0 22L33 1 66 22 66 49 33 69 0 49Z" fill="#28304a" stroke="#617192" stroke-opacity=".55"/><path d="M0 22L33 42 66 22M33 42V69" stroke="#10182e" stroke-width="2" fill="none"/></g><filter id="fg"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g transform="translate(130 55)"><use href="#hex" x="66" y="0"/><use href="#hex" x="132" y="0"/><use href="#hex" x="198" y="0"/><use href="#hex" x="33" y="50"/><use href="#hex" x="99" y="50"/><use href="#hex" x="165" y="50"/><use href="#hex" x="231" y="50"/><use href="#hex" x="0" y="100"/><use href="#hex" x="66" y="100"/><use href="#hex" x="132" y="100"/><use href="#hex" x="198" y="100"/><use href="#hex" x="264" y="100"/><use href="#hex" x="33" y="150"/><use href="#hex" x="99" y="150"/><use href="#hex" x="165" y="150"/><use href="#hex" x="231" y="150"/><path d="M99 24L132 74 99 124 132 174 198 174" fill="none" stroke="#79ffee" stroke-width="5" stroke-linecap="round" filter="url(#fg)"/><path d="M231 24L198 74 264 74 297 124 264 174" fill="none" stroke="#ffb255" stroke-width="5" stroke-linecap="round" filter="url(#fg)"/><g fill="#6eefe6" stroke="#e7fff8" filter="url(#fg)"><path d="M99 2L110 26 99 39 88 26Z"/><path d="M198 152L209 176 198 188 187 176Z"/></g><g fill="#ffbf69" stroke="#fff1cd" filter="url(#fg)"><path d="M231 2L242 26 231 39 220 26Z"/><path d="M264 152L275 176 264 188 253 176Z"/></g></g><text x="300" y="309" text-anchor="middle" font-family="monospace" fill="#91b9d1" font-size="12" letter-spacing="5">ENERGY ROUTING / PUZZLE SYSTEM</text></svg></div><div class="work-info"><div class="mono accent">02 / 3D Gaming</div><h3>FluxGrid</h3><p>3D hex routing puzzle with progressive sectors, energy mechanics, saved progress and an Android build.</p><div class="meta"><span>THREE.JS · TYPESCRIPT · SUPABASE</span><span class="go" aria-hidden="true">↗</span></div></div></a>
+<a class="work" data-category="web gaming" href="https://kaoswars.com/"><div class="visual kaosvisual"><span class="badge">COLLABORATION</span><svg viewBox="0 0 600 338" aria-hidden="true"><defs><linearGradient id="k" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3bc8b"/><stop offset="1" stop-color="#ac497d"/></linearGradient></defs><g fill="none" stroke="#ef9dbe" stroke-opacity=".2"><circle cx="300" cy="162" r="135"/><circle cx="300" cy="162" r="104"/><circle cx="300" cy="162" r="75"/><path d="M95 270L300 40 504 270M300 10V324M72 162H528" stroke-dasharray="4 8"/></g><g fill="url(#k)"><path d="M300 61L339 139 390 101 357 175 402 244 331 205 300 275 269 205 198 244 243 175 210 101 261 139Z" opacity=".32"/><path d="M300 78L326 143 362 158 327 183 300 247 273 183 238 158 274 143Z"/><path d="M300 125L313 158 300 191 287 158Z" fill="#371b36"/></g><text x="300" y="294" fill="#f7d4d7" font-size="26" font-family="sans-serif" text-anchor="middle" font-weight="bold" letter-spacing="7">KAOS WARS</text></svg></div><div class="work-info"><div class="mono accent">03 / Game website</div><h3>KAOS WARS</h3><p>Website and development collaboration for an independent 3v3 mobile game.</p><div class="meta"><span>WEB DEVELOPMENT · GAME UI</span><span class="go" aria-hidden="true">↗</span></div></div></a>
+<a class="work" data-category="web gaming ai" href="https://albubux-game.com/"><div class="visual albvisual"><span class="badge">CONTRIBUTION</span><svg viewBox="0 0 600 338" aria-hidden="true"><defs><linearGradient id="cube" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#96e2fb"/><stop offset="1" stop-color="#9088ff"/></linearGradient></defs><g stroke="#a1a9ef" fill="none" stroke-opacity=".2"><path d="M50 270L300 80 550 270 300 331ZM98 270L300 115 502 270 300 320ZM145 270L300 150 455 270 300 310Z"/><circle cx="300" cy="148" r="115" stroke-dasharray="3 9"/></g><g transform="translate(228 69)"><path d="M72 0L144 41 72 84 0 41Z" fill="url(#cube)"/><path d="M0 41L72 84 72 171 0 128Z" fill="#667db8"/><path d="M144 41L72 84 72 171 144 128Z" fill="#434a86"/><path d="M72 84V171M0 41L72 84 144 41" stroke="#c1d8ff" stroke-opacity=".6" fill="none"/></g><g transform="translate(78 113)"><rect width="146" height="59" rx="9" fill="#17253a" stroke="#849dce"/><text x="13" y="20" fill="#b8c4e0" font-family="monospace" font-size="10">PROMPT</text><rect x="13" y="30" width="115" height="6" rx="2" fill="#8eb7e2"/><rect x="13" y="42" width="81" height="5" rx="2" fill="#556b96"/></g><g transform="translate(391 189)"><rect width="130" height="54" rx="9" fill="#17253a" stroke="#849dce"/><text x="12" y="20" fill="#b8c4e0" font-family="monospace" font-size="10">GENERATE</text><rect x="12" y="30" width="106" height="8" rx="3" fill="#8d9ef4"/></g><text x="300" y="307" text-anchor="middle" font-family="monospace" fill="#a9b9ed" font-size="12" letter-spacing="4">PROMPT TO PLAYABLE WORLD</text></svg></div><div class="work-info"><div class="mono accent">04 / AI Gaming</div><h3>Albubux Game</h3><p>Contribution to the AI-assisted game creation feature that lets users turn ideas into playable experiences.</p><div class="meta"><span>AI-ASSISTED GAME CREATION</span><span class="go" aria-hidden="true">↗</span></div></div></a>
+</div>
+<div class="creative" id="creative"><div class="creative-copy"><span class="mono accent">05 / Creative direction</span><h3>Built to be<br>seen.</h3><p>AI-assisted advertising concepts, from high-end fragrance cinematography to bold snack product visuals. Independent portfolio studies, not commissioned by the featured brands.</p><a href="creative.html" class="btn primary">Explore creative work ↗</a></div><div class="films"><div class="film"><video controls muted playsinline preload="metadata" aria-label="Luxury fragrance concept"><source src="novabyte-perfume-concept.mp4" type="video/mp4"></video><span>01 / Luxury fragrance • 8s</span></div><div class="film"><video controls muted playsinline preload="metadata" aria-label="Snack product concept"><source src="novabyte-snack-concept.mp4" type="video/mp4"></video><span>02 / Product motion • 21s</span></div></div></div>
+</div></section>
+<section class="light" id="services"><div class="wrap"><div class="section-header"><div><div class="section-kicker mono">03 / Capabilities</div><h2>More than code.</h2></div><p>From interface to infrastructure, with attention to details that make the product feel complete.</p></div><div class="services">
+<article class="service"><div class="num">01 / ENGINEERING</div><div class="mini">&lt;/&gt;</div><h3>Full-stack web</h3><p>Responsive applications, React and TypeScript interfaces, data integrations, REST APIs, Supabase and deployment.</p></article>
+<article class="service"><div class="num">02 / INTERACTIVE</div><div class="mini">◇</div><h3>Games &amp; Web3</h3><p>Interactive 3D experiences, browser and mobile game systems, wallet connectivity, token data and payment interfaces.</p></article>
+<article class="service"><div class="num">03 / CREATIVE</div><div class="mini">✳</div><h3>AI-assisted design</h3><p>Visual concepts, product advertisements, motion studies and AI-assisted building workflows, with code review and iteration.</p></article></div></div></section>
+<section id="about" class="section"><div class="wrap process"><div class="process-intro"><div class="section-kicker mono accent">04 / How I work</div><h2>Ideas into<br>execution<span class="accent">.</span></h2><p>I'm an independent developer operating under NovaByte. I started with Python and moved into web development, games and the blockchain ecosystem. I like building projects that can be opened, tested and shared.</p><a class="btn outline" href="cv.html">View professional CV ↗</a></div><div class="steps"><article class="step"><span class="num">01</span><div><h3>Understand the problem</h3><p>Identify the brief, audience, core requirements and practical constraints.</p></div></article><article class="step"><span class="num">02</span><div><h3>Prototype the experience</h3><p>Translate the idea into a clear interaction flow, interface and technical plan.</p></div></article><article class="step"><span class="num">03</span><div><h3>Implement and iterate</h3><p>Build, test, review the output and refine the details that matter.</p></div></article><article class="step"><span class="num">04</span><div><h3>Ship with clarity</h3><p>Deploy, document and communicate the result through written updates and demonstrations.</p></div></article></div></div></section>
+<div class="about-band"><div class="wrap"><div><div class="mono accent">Independent / Remote</div><h3>NovaByte</h3><p>Five years of hands-on project experience across full-stack development, creative tools and interactive systems.</p></div><div class="about-details"><span class="tag"><i class="dot"></i>Open to paid development &amp; creative contracts</span><span class="tag">↗ Written-first collaboration &amp; technical documentation</span><span class="tag">↗ GitHub, live demos and portfolio evidence</span></div></div></div>
+<section id="contact" class="contact"><div class="wrap contact-grid"><div><div class="mono accent">05 / Contact</div><h2>Let's build<br>something<span class="accent">.</span></h2><p>Available for remote software, web, game and AI-assisted creative work. Tell me what you are building.</p><a class="email" href="mailto:novabyteondot@gmail.com">novabyteondot@gmail.com ↗</a></div><form id="contact-form"><div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Name"></div><div class="field"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div><div class="field"><label for="message">What are you working on?</label><textarea id="message" name="message" required placeholder="Project details, scope or opportunity…"></textarea></div><button class="btn primary" type="submit">Compose email ↗</button><small>Opens your email app with your message ready to send.</small></form></div></section>
+</main><footer class="footer"><div class="wrap"><a class="brand" href="#top"><span class="brand-icon">NB</span>NovaByte</a><div class="links"><a href="https://github.com/novabyteondot">GitHub ↗</a><a href="https://x.com/novabyteondot">X ↗</a><a href="https://t.me/GhostNova1">Telegram ↗</a><a href="cv.html">CV ↗</a><a href="creative.html">Creative ↗</a></div><span class="copy">© 2027 NovaByte. Independent development.</span></div></footer>
+<script>
+const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+const filters=document.querySelectorAll('.filter'),works=document.querySelectorAll('.work');
+filters.forEach(button=>button.addEventListener('click',()=>{const value=button.dataset.filter;filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));works.forEach(card=>card.hidden=value!=='all'&&!card.dataset.category.split(' ').includes(value))}));
+document.getElementById('contact-form').addEventListener('submit',e=>{e.preventDefault();const data=new FormData(e.currentTarget);const subject=encodeURIComponent('Portfolio enquiry from '+data.get('name'));const body=encodeURIComponent('Name: '+data.get('name')+'\nEmail: '+data.get('email')+'\n\n'+data.get('message'));window.location.href='mailto:novabyteondot@gmail.com?subject='+subject+'&body='+body});
+</script></body></html>
