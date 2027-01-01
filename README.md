@@ -2,26 +2,40 @@
 
 **Permanent aphonia, but I still cook.**
 
-I'm a developer building things across web, mobile, blockchain, trading, and game development. I work remotely from home, learn in public, and turn ideas into practical projects.
+I'm a developer building things across web, mobile, blockchain, trading, systems, automation, and game development. I work remotely from home, learn in public, and turn ideas into practical projects.
 
 ## What I Specialize In
 
 - **Full-stack web development** — building interactive applications and polished user experiences
-- **Blockchain & Web3** — Solana applications, USDC payments, Solana Pay, wallets, swaps, and on-chain integrations
-- **Trading and automation** — crypto and sports-arbitrage trading systems, trade dashboards, analytics, and scheduled trades
-- **Game development** — browser games, 3D puzzle experiences, mobile builds, game logic, and leaderboards
-- **API and database development** — application interfaces, payment tracking, relational data, and backend workflows
-- **Automation and tooling** — scripts, developer tools, scheduled processes, and deployment workflows
-- **UI/UX implementation** — responsive interfaces, CSS-driven design, and interactive experiences
+- **Blockchain and smart contracts** — Solana, Rust and Anchor programs, Solidity smart contracts, USDC payments, Solana Pay, wallets, swaps, DeFi, and on-chain integrations
+- **Trading and automation** — crypto and sports-arbitrage trading systems, trade dashboards, analytics, bots, and scheduled trades
+- **Game development** — browser games, 3D puzzle experiences, mobile builds, game logic, graphics, and leaderboards
+- **Systems and backend development** — APIs, databases, services, performance, security, and distributed workflows
+- **Mobile development** — Android applications, APK builds, and cross-platform mobile experiences
+- **Automation and tooling** — scripts, developer tools, CI/CD, scheduled processes, bots, and deployment workflows
+- **UI/UX implementation** — responsive interfaces, CSS-driven design, animations, and interactive experiences
 
-## Languages and Technologies
+## Programming Languages
 
-I work across **12+ programming languages and technologies**, including:
+I write code across my niche in **20+ languages and technologies**:
 
-- **Languages:** TypeScript, JavaScript, Python, HTML, CSS, PL/pgSQL, Shell, and Smali
-- **Databases:** PostgreSQL, SQL
-- **Platforms:** Solana, Web3, Docker
-- **Domains:** Web development, mobile, blockchain, game development, trading automation, and APIs
+- **Web:** TypeScript, JavaScript, HTML, CSS, Node.js
+- **Systems:** Rust, C, C++, and assembly
+- **Blockchain:** Solidity, Rust, Vyper, Move, and Cairo
+- **Backend:** Python, Java, C#, Go, PHP, Ruby, and Kotlin
+- **Mobile:** Java, Kotlin, Swift, Dart, and React Native
+- **Database:** SQL, PL/pgSQL, PostgreSQL, MongoDB, and Redis
+- **Scripting and DevOps:** Bash, Shell, PowerShell, Python, Docker, and CI/CD
+- **Other platforms:** Android, Smali, Lua, and WebAssembly
+
+## Tools and Platforms
+
+- Solana, Ethereum, EVM chains, Anchor, Smart contracts, DeFi, Web3, and wallets
+- React, Next.js, Node.js, Express, REST APIs, GraphQL, and WebSockets
+- PostgreSQL, Redis, MongoDB, Supabase, and SQL databases
+- Docker, Linux, Git, GitHub Actions, cloud hosting, and deployment automation
+- Unity concepts, browser game engines, 3D experiences, and mobile game builds
+- Trading APIs, Jupiter, payment protocols, analytics, bots, and market automation
 
 ## Featured Areas
 
@@ -32,10 +46,10 @@ I work across **12+ programming languages and technologies**, including:
 
 ## Currently
 
--  Building and improving my GitHub projects
--  Expanding across blockchain, automation, game development, and full-stack systems
--  Open to conversations about software, ideas, and collaboration
--  Find me online as **@Novabyteondot**
+- Building and improving my GitHub projects
+- Expanding across blockchain, smart contracts, automation, game development, and full-stack systems
+- Open to conversations about software, ideas, and collaboration
+- Find me online as **@Novabyteondot**
 
 ## Connect
 
