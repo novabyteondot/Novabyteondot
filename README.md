@@ -56,7 +56,7 @@ I write code across my niche in **20+ languages and technologies**:
 - [GitHub](https://github.com/novabyteondot)
 - [X / Twitter](https://x.com/Novabyteondot)
 - [Telegram](https://t.me/GhostNova1)
-
+- [Website](https://novabyteondot.github.io/Novabyteondot)
 ## GitHub Stats
 
 <p align="center">
